@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #1d2753;
+  --cyan: #00a0e3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased text-gray-900 bg-white;
+}
+
+body.about-custom-cursor,
+body.about-custom-cursor * {
+  cursor: none !important;
+}
+
+@keyframes asphaltMove {
+  0% { background-position: 0 0; }
+  100% { background-position: 60px 60px; }
+}
