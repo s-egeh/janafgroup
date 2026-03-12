@@ -62,8 +62,7 @@ export default function TransportationPage() {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
             y: heroY,
-            backgroundImage: "url('/hero-logistics.jpg')",
-            background: "linear-gradient(135deg, #1d2753 0%, #2d3a6b 100%)",
+            backgroundImage: "url('https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
           }}
         />
         <div className="absolute inset-0 bg-navy/60 bg-gradient-to-t from-navy/95 via-transparent to-navy/50" />
@@ -113,8 +112,7 @@ export default function TransportationPage() {
               <div
                 className="absolute inset-0 bg-cover bg-center"
                 style={{
-                  backgroundImage: "url('/hero-logistics.jpg')",
-                  background: "linear-gradient(135deg, #1d2753 0%, #2d3a6b 100%)",
+                  backgroundImage: "url('https://images.unsplash.com/photo-1734903251828-b8d4c0423e56?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
                 }}
               />
             </motion.div>

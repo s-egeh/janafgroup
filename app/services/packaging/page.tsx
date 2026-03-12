@@ -27,12 +27,12 @@ const solutions = [
   {
     title: "Palletizing & Securing",
     copy: "Precision load balancing. We utilize industrial-grade strapping, blocking, and bracing to maximize container space and ensure zero movement.",
-    image: "/hero-logistics.jpg",
+    image: "https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     title: "Weather-Proofing & Shrink Wrapping",
     copy: "Creating an impenetrable barrier against the elements. We use specialized moisture-barrier bags, desiccants, and heavy-duty shrink wrap to prevent rust and water damage.",
-    image: "/hero-energy.jpg",
+    image: "https://images.unsplash.com/photo-1656988826404-bbb5ccb779bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   },
   {
     title: "On-Site Packaging Strike Teams",
@@ -141,7 +141,6 @@ export default function PackagingPage() {
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
                   style={{
                     backgroundImage: `url('${item.image}')`,
-                    background: "linear-gradient(135deg, #1d2753 0%, #2d3a6b 100%)",
                   }}
                 />
                 <div className="absolute inset-0 bg-navy/75 group-hover:bg-navy/55 transition-colors duration-300" />

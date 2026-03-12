@@ -4,13 +4,20 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Truck, Container, Fuel, Package } from "lucide-react";
 
+const HERO_LOGISTICS =
+  "https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
+const HERO_ENERGY =
+  "https://images.unsplash.com/photo-1656988826404-bbb5ccb779bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
+const HERO_PACKAGING =
+  "https://images.unsplash.com/photo-1590497008432-598f04441de8?q=80&w=1391&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D";
+
 const services = [
   {
     slug: "logistics",
     title: "Precision Logistics",
     description: "End-to-end supply chain orchestration and customs clearance.",
     href: "/services/logistics",
-    image: "/hero-logistics.jpg",
+    image: HERO_LOGISTICS,
     fallback: "linear-gradient(135deg, #1d2753 0%, #2d3a6b 100%)",
   },
   {
@@ -18,7 +25,7 @@ const services = [
     title: "Heavy-Duty Transportation",
     description: "Versatile flatbeds and cargo transit for rugged terrains.",
     href: "/services/transportation",
-    image: "/hero-logistics.jpg",
+    image: HERO_LOGISTICS,
     fallback: "linear-gradient(135deg, #1d2753 0%, #2d3a6b 80%, #1d2753 100%)",
   },
   {
@@ -26,7 +33,7 @@ const services = [
     title: "Energy Products Haulage",
     description: "Certified, highly-secure transport for volatile and sensitive cargo.",
     href: "/services/energy-haulage",
-    image: "/hero-energy.jpg",
+    image: HERO_ENERGY,
     fallback: "linear-gradient(135deg, #0a1628 0%, #1d2753 50%, #00a0e3 100%)",
   },
   {
@@ -34,7 +41,7 @@ const services = [
     title: "Industrial Packaging",
     description: "Heavy-duty crating and weather-proof protection for transit.",
     href: "/services/packaging",
-    image: "/hero-packaging.jpg",
+    image: HERO_PACKAGING,
     fallback: "linear-gradient(135deg, #1d2753 0%, #00a0e3 50%, #1d2753 100%)",
   },
 ];
@@ -54,7 +61,7 @@ export default function ServicesPage() {
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url('/hero-logistics.jpg')",
+            backgroundImage: `url('${HERO_LOGISTICS}')`,
             background: "linear-gradient(135deg, #0a1628 0%, #1d2753 70%, #0a1628 100%)",
           }}
         />

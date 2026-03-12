@@ -58,8 +58,7 @@ export function AboutSection() {
             <div
               className="absolute inset-0 bg-cover bg-center bg-no-repeat"
               style={{
-                backgroundImage: "url('/hero-logistics.jpg')",
-                background: "linear-gradient(135deg, #1d2753 0%, #2d3a6b 100%)",
+                backgroundImage: "url('https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
               }}
             />
             <div className="absolute inset-0 bg-navy/20" />

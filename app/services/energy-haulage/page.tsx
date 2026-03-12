@@ -54,8 +54,7 @@ export default function EnergyHaulagePage() {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
             y: heroY,
-            backgroundImage: "url('/hero-energy.jpg')",
-            background: "linear-gradient(135deg, #0a0a0f 0%, #1d2753 50%, #0a1628 100%)",
+            backgroundImage: "url('https://images.unsplash.com/photo-1656988826404-bbb5ccb779bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy/95 via-transparent to-cyan-950/30" />
@@ -112,8 +111,7 @@ export default function EnergyHaulagePage() {
               <div
                 className="absolute inset-0 bg-cover bg-center"
                 style={{
-                  backgroundImage: "url('/hero-energy.jpg')",
-                  background: "linear-gradient(135deg, #1d2753 0%, #0a1628 100%)",
+                  backgroundImage: "url('https://images.unsplash.com/photo-1656988826404-bbb5ccb779bc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')",
                 }}
               />
               <div className="absolute inset-0 bg-navy/50" />
@@ -224,12 +222,12 @@ function CommandCenterDashboard() {
     >
       {/* Base screen: map background */}
       <div className="relative w-full h-80 sm:h-96 bg-[#0a1628]">
-        {/* Dark-mode/satellite map background — use local /map-command-center.jpg if available */}
+        {/* Map-style background */}
         <div
           className="absolute inset-0 w-full h-full bg-cover bg-center"
           style={{
             backgroundImage:
-              "url('/map-command-center.jpg'), linear-gradient(180deg, #0d2137 0%, #0a1628 50%, #071018 100%)",
+              "url('https://images.unsplash.com/photo-1569336415962-a4bd9f61cd52?q=80&w=1170&auto=format&fit=crop'), linear-gradient(180deg, #0d2137 0%, #0a1628 50%, #071018 100%)",
           }}
         />
         <div className="absolute inset-0 bg-navy/30 pointer-events-none" />
