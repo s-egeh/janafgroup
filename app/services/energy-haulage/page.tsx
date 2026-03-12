@@ -99,7 +99,7 @@ export default function EnergyHaulagePage() {
                 The Safety First Philosophy
               </h2>
               <p className="mt-6 text-white/80 leading-relaxed text-lg">
-                Transporting fuels, chemicals, and volatile energy products requires an uncompromising culture of safety. At JANAF, safety isn&apos;t a checklist—it&apos;s our operational baseline. We provide certified operators and highly-specialized tankers designed to move hazardous cargo securely across Ghana and beyond.
+                Transporting fuels, chemicals, and volatile energy products requires an uncompromising culture of safety. At J&A Nexus, safety isn&apos;t a checklist—it&apos;s our operational baseline. We provide certified operators and highly-specialized tankers designed to move hazardous cargo securely across Ghana and beyond.
               </p>
             </motion.div>
             <motion.div

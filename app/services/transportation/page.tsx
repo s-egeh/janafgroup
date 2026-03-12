@@ -128,7 +128,7 @@ export default function TransportationPage() {
                 The Fleet Philosophy
               </h2>
               <p className="mt-6 text-gray-600 leading-relaxed text-lg">
-                Terrain and distance are not excuses. When you book a JANAF rig, you are booking a guarantee. Our fleet of heavy-duty flatbeds and cargo trucks are engineered to transport raw materials, construction equipment, and containerized freight across the region without faltering.
+                Terrain and distance are not excuses. When you book a J&A Nexus rig, you are booking a guarantee. Our fleet of heavy-duty flatbeds and cargo trucks are engineered to transport raw materials, construction equipment, and containerized freight across the region without faltering.
               </p>
             </motion.div>
           </div>

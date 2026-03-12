@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "233257808855";
-const PRE_FILLED_MESSAGE = "Hello JANAF Dispatch, I would like to request a quote for...";
+const PRE_FILLED_MESSAGE = "Hello J&A Nexus Dispatch, I would like to request a quote for...";
 const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, "")}?text=${encodeURIComponent(PRE_FILLED_MESSAGE)}`;
 
 function WhatsAppIcon({ className }: { className?: string }) {
@@ -25,7 +25,7 @@ export function WhatsAppFAB() {
       href={WA_LINK}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with JANAF Dispatch on WhatsApp"
+      aria-label="Chat with J&A Nexus Dispatch on WhatsApp"
       className="fixed bottom-6 right-6 z-[9999] flex items-center overflow-hidden rounded-full no-underline focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-white h-14"
       style={{
         background: "linear-gradient(135deg, #00a0e3 0%, #25D366 100%)",

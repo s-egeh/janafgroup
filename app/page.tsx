@@ -9,16 +9,16 @@ import { ContactQuoteSection } from "@/components/ContactQuoteSection";
 export const metadata: Metadata = {
   title: "Home",
   description:
-    "JANAF Unified Group—logistics, heavy-duty transportation, energy haulage & industrial packaging. Rooted in Tema Community 25, Golf Junction, Ghana. Get a quote.",
+    "J&A Nexus Limited—logistics, heavy-duty transportation, energy haulage & industrial packaging. Rooted in Tema Community 25, Golf Junction, Ghana. Get a quote.",
   openGraph: {
-    title: "JANAF Unified Group | Logistics, Transportation & Haulage",
+    title: "J&A Nexus Limited | Logistics, Transportation & Haulage",
     description:
-      "JANAF Unified Group—logistics, heavy-duty transportation, energy haulage & industrial packaging. Tema Community 25, Ghana.",
-    images: ["/Janaf.png"],
+      "J&A Nexus Limited—logistics, heavy-duty transportation, energy haulage & industrial packaging. Tema Community 25, Ghana.",
+    images: ["/Nexus.png"],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/Janaf.png"],
+    images: ["/Nexus.png"],
   },
 };
 

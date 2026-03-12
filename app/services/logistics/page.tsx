@@ -143,7 +143,7 @@ export default function LogisticsPage() {
                 The Command Center Philosophy
               </h2>
               <p className="mt-6 text-gray-600 leading-relaxed text-lg">
-                In the logistics sector, friction costs money. At JANAF Unified Group, we act as the shock absorbers for your supply chain. We don&apos;t just move boxes; we orchestrate complex trade movements, eliminate bureaucratic bottlenecks at the port, and ensure a seamless transition from sea to land.
+                In the logistics sector, friction costs money. At J&A Nexus Limited, we act as the shock absorbers for your supply chain. We don&apos;t just move boxes; we orchestrate complex trade movements, eliminate bureaucratic bottlenecks at the port, and ensure a seamless transition from sea to land.
               </p>
             </motion.div>
             <motion.div

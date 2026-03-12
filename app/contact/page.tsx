@@ -22,7 +22,7 @@ const HAZMAT_TYPES = [
 ];
 
 const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "233257808855";
-const WA_DISPATCH_MSG = "Hello JANAF Dispatch, I need a rig on the road within the next 12 hours. Please advise.";
+const WA_DISPATCH_MSG = "Hello J&A Nexus Dispatch, I need a rig on the road within the next 12 hours. Please advise.";
 const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, "")}?text=${encodeURIComponent(WA_DISPATCH_MSG)}`;
 
 // —— Hero: Split screen (navy left, map right) ——
@@ -49,7 +49,7 @@ function ContactHero() {
       </div>
       <div className="relative h-[320px] md:h-auto min-h-[320px] order-1 md:order-2 bg-[#1d2753] overflow-hidden">
         <iframe
-          title="JANAF HQ - Tema Community 25, Golf Junction"
+          title="J&A Nexus HQ - Tema Community 25, Golf Junction"
           src="https://www.openstreetmap.org/export/embed.html?bbox=-0.03%2C5.65%2C0.01%2C5.69&layer=mapnik&marker=5.6698%2C-0.0167"
           className="absolute inset-0 w-full h-full border-0 grayscale-[80%] contrast-125 brightness-[0.65]"
           loading="lazy"
@@ -77,7 +77,7 @@ const contactCards = [
   {
     icon: Mail,
     title: "Digital Pipeline",
-    line1: "janafgroup1@gmail.com",
+    line1: "contact@jandnexus.com",
     line2: "Quotes and general inquiries.",
   },
 ];
@@ -530,7 +530,7 @@ function WhatsAppBanner() {
           href={WA_LINK}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat with JANAF Dispatch on WhatsApp"
+          aria-label="Chat with J&A Nexus Dispatch on WhatsApp"
           className="inline-flex items-center gap-3 px-8 py-4 rounded-xl font-semibold text-white shadow-lg"
           style={{
             background: "linear-gradient(135deg, #25D366 0%, #128C7E 100%)",

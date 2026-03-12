@@ -164,7 +164,7 @@ function MagneticSocial({
 const quickLinks = [
   { href: "/#home", label: "Home" },
   { href: "/services", label: "Services" },
-  { href: "/#why-janaf", label: "The JANAF Advantage" },
+  { href: "/#why-jandnexus", label: "The J&A Nexus Advantage" },
   { href: "#", label: "Track Shipment" },
 ];
 
@@ -244,8 +244,8 @@ export function Footer() {
           <div className="lg:col-span-1">
             <Link href="/#home" className="inline-block">
               <Image
-                src="/Janaf.png"
-                alt="JANAF Unified Group"
+                src="/Nexus.png"
+                alt="J&A Nexus Limited"
                 width={160}
                 height={44}
                 className="h-10 w-auto object-contain object-left"
@@ -326,7 +326,7 @@ export function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
             <p className="text-sm text-white/70">
-              © 2024 JANAF Unified Group. Built for the Long Haul.
+              © 2024 J&A Nexus Limited. Built for the Long Haul.
             </p>
             <div className="flex items-center gap-3">
               {socialLinks.map((s) => (

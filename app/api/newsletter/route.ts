@@ -29,7 +29,7 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         email_address: email,
-        tags: ["janaf-website", "dispatch-updates"],
+        tags: ["jandnexus-website", "dispatch-updates"],
       }),
     });
 

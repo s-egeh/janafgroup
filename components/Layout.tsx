@@ -10,7 +10,7 @@ import { Footer } from "@/components/Footer";
 const navLinks = [
   { href: "/#home", label: "Home" },
   { href: "/about", label: "About Us" },
-  { href: "/#why-janaf", label: "Why JANAF" },
+  { href: "/#why-jandnexus", label: "Why J&A Nexus" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -49,8 +49,8 @@ export function MainLayout({ children }: { children: React.ReactNode }) {
                 transition={{ type: "spring", stiffness: 400, damping: 17 }}
               >
                 <Image
-                  src="/Janaf.png"
-                  alt="JANAF Unified Group"
+                  src="/Nexus.png"
+                  alt="J&A Nexus Limited"
                   width={180}
                   height={48}
                   className="h-10 w-auto md:h-12 object-contain object-left"

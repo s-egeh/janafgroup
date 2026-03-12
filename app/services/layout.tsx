@@ -5,14 +5,14 @@ export const metadata: Metadata = {
   description:
     "Comprehensive supply chain solutions: Precision Logistics, Heavy-Duty Transportation, Energy Haulage, Industrial Packaging. Tema, Ghana.",
   openGraph: {
-    title: "Services | JANAF Unified Group",
+    title: "Services | J&A Nexus Limited",
     description:
       "Precision Logistics, Heavy-Duty Transportation, Energy Haulage, Industrial Packaging. Tema, Ghana.",
-    images: ["/Janaf.png"],
+    images: ["/Nexus.png"],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/Janaf.png"],
+    images: ["/Nexus.png"],
   },
 };
 

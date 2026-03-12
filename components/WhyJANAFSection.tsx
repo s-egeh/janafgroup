@@ -28,7 +28,7 @@ export function WhyJANAFSection() {
 
   return (
     <section
-      id="why-janaf"
+      id="why-jandnexus"
       ref={sectionRef}
       className="relative py-20 md:py-28 overflow-hidden"
     >
@@ -52,7 +52,7 @@ export function WhyJANAFSection() {
           viewport={{ once: true }}
           transition={{ type: "spring", stiffness: 80, damping: 20 }}
         >
-          The JANAF Advantage
+          The J&A Nexus Advantage
         </motion.h2>
 
         <div className="relative">

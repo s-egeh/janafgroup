@@ -3,16 +3,16 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Initiate dispatch. Direct lines to JANAF operational command. Tema Community 25, Golf Junction. Request fleet & freight operations or chat with dispatch via WhatsApp.",
+    "Initiate dispatch. Direct lines to J&A Nexus operational command. Tema Community 25, Golf Junction. Request fleet & freight operations or chat with dispatch via WhatsApp.",
   openGraph: {
-    title: "Contact Us | JANAF Unified Group",
+    title: "Contact Us | J&A Nexus Unified Group",
     description:
-      "Contact JANAF—dispatch, fleet & freight. Tema Community 25, Golf Junction. WhatsApp & email.",
-    images: ["/Janaf.png"],
+      "Contact J&A Nexus—dispatch, fleet & freight. Tema Community 25, Golf Junction. WhatsApp & email.",
+    images: ["/Nexus.png"],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/Janaf.png"],
+    images: ["/Nexus.png"],
   },
 };
 

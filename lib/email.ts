@@ -10,7 +10,7 @@ const transporter = nodemailer.createTransport({
   },
 });
 
-const TO_EMAIL = "janafgroup1@gmail.com";
+const TO_EMAIL = process.env.CONTACT_EMAIL || "contact@jandnexus.com";
 
 export async function sendContactEmail(data: {
   name: string;
@@ -27,7 +27,7 @@ export async function sendContactEmail(data: {
     from: process.env.SMTP_USER,
     to: TO_EMAIL,
     replyTo: data.email,
-    subject: `[JANAF] Contact from ${data.name}`,
+    subject: `[J&A Nexus] Contact from ${data.name}`,
     text: [
       `Name: ${data.name}`,
       `Email: ${data.email}`,
@@ -59,10 +59,10 @@ export async function sendServiceInquiryEmail(data: {
   }
   const { formType, name, email, message, ...rest } = data;
   const subjectByType: Record<string, string> = {
-    logistics: "[JANAF] Logistics inquiry",
-    transportation: "[JANAF] Request a Truck",
-    energy: "[JANAF] Energy Transport Inquiry",
-    packaging: "[JANAF] Packaging Quote Request",
+    logistics: "[J&A Nexus] Logistics inquiry",
+    transportation: "[J&A Nexus] Request a Truck",
+    energy: "[J&A Nexus] Energy Transport Inquiry",
+    packaging: "[J&A Nexus] Packaging Quote Request",
   };
   const label = (key: string) =>
     key.replace(/([A-Z])/g, " $1").replace(/^./, (s) => s.toUpperCase()).trim();
@@ -85,7 +85,7 @@ export async function sendServiceInquiryEmail(data: {
     from: process.env.SMTP_USER,
     to: TO_EMAIL,
     replyTo: email,
-    subject: subjectByType[formType] || `[JANAF] ${formType} inquiry`,
+    subject: subjectByType[formType] || `[J&A Nexus] ${formType} inquiry`,
     text: lines.join("\n"),
     html: htmlParts.join(""),
   });
@@ -132,7 +132,7 @@ export async function sendDispatchEmail(data: {
     from: process.env.SMTP_USER,
     to: TO_EMAIL,
     replyTo: data.email,
-    subject: `[JANAF Dispatch] ${data.department} – ${data.company}`,
+    subject: `[J&A Nexus Dispatch] ${data.department} – ${data.company}`,
     text: lines.join("\n"),
     html: htmlParts.join(""),
   });
@@ -154,7 +154,7 @@ export async function sendQuoteEmail(data: {
     from: process.env.SMTP_USER,
     to: TO_EMAIL,
     replyTo: data.email,
-    subject: `[JANAF] Quote request from ${data.name}`,
+    subject: `[J&A Nexus] Quote request from ${data.name}`,
     text: [
       `Name: ${data.name}`,
       `Email: ${data.email}`,

@@ -334,7 +334,7 @@ export function ContactQuoteSection() {
           <div className="lg:sticky lg:top-24 self-start">
             <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm h-[400px] md:h-[500px] bg-gray-100">
               <iframe
-                title="JANAF Unified Group - Golf Junction, Community 25, Tema, Ghana"
+                title="J&A Nexus Limited - Golf Junction, Community 25, Tema, Ghana"
                 src="https://www.google.com/maps/embed?q=Golf+Junction+Community+25+Tema+Ghana&zoom=15&hl=en"
                 width="100%"
                 height="100%"

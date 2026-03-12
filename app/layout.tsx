@@ -5,20 +5,20 @@ import { MainLayout } from "@/components/Layout";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.janafgroup.com";
-const defaultTitle = "JANAF Unified Group | Logistics, Transportation & Haulage";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.jandnexus.com";
+const defaultTitle = "J&A Nexus Limited | Logistics, Transportation & Haulage";
 const defaultDescription =
-  "JANAF Unified Group - Logistics, Transportation, Energy Products Haulage & Packaging. Tema Community 25, Golf Junction, Ghana.";
+  "J&A Nexus Limited - Logistics, Transportation, Energy Products Haulage & Packaging. Tema Community 25, Golf Junction, Ghana.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: defaultTitle,
-    template: "%s | JANAF Unified Group",
+    template: "%s | J&A Nexus Limited",
   },
   description: defaultDescription,
   keywords: [
-    "JANAF Unified Group",
+    "J&A Nexus Limited",
     "logistics Ghana",
     "transportation Tema",
     "haulage",
@@ -28,21 +28,21 @@ export const metadata: Metadata = {
     "Tema port",
     "supply chain Ghana",
   ],
-  authors: [{ name: "JANAF Unified Group", url: siteUrl }],
-  creator: "JANAF Unified Group",
+  authors: [{ name: "J&A Nexus Limited", url: siteUrl }],
+  creator: "J&A Nexus Limited",
   openGraph: {
     type: "website",
     locale: "en_GH",
     url: siteUrl,
-    siteName: "JANAF Unified Group",
+    siteName: "J&A Nexus Limited",
     title: defaultTitle,
     description: defaultDescription,
     images: [
       {
-        url: "/Janaf.png",
+        url: "/Nexus.png",
         width: 1200,
         height: 630,
-        alt: "JANAF Unified Group - Logistics, Transportation & Haulage",
+        alt: "J&A Nexus Limited - Logistics, Transportation & Haulage",
       },
     ],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: defaultTitle,
     description: defaultDescription,
-    images: ["/Janaf.png"],
+    images: ["/Nexus.png"],
   },
   robots: {
     index: true,
@@ -77,9 +77,9 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "JANAF Unified Group",
+  name: "J&A Nexus Limited",
   url: siteUrl,
-  logo: `${siteUrl}/Janaf.png`,
+  logo: `${siteUrl}/Nexus.png`,
   description: defaultDescription,
   address: {
     "@type": "PostalAddress",

@@ -5,7 +5,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 
 const headline = "Rooted in Tema. Built for the Long Haul.";
 const bodyText =
-  "We don't just move cargo; we keep the arteries of industry flowing. Situated strategically at Golf Junction, Tema Community 25, JANAF Unified Group bridges the gap between the port and the hinterland. We are a team of logistics veterans, drivers, and supply chain problem-solvers who know that in this business, excuses don't deliver freight. Results do.";
+  "We don't just move cargo; we keep the arteries of industry flowing. Situated strategically at Golf Junction, Tema Community 25, J&A Nexus Limited bridges the gap between the port and the hinterland. We are a team of logistics veterans, drivers, and supply chain problem-solvers who know that in this business, excuses don't deliver freight. Results do.";
 
 export function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null);

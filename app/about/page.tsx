@@ -21,7 +21,7 @@ import { ParticleGlobe } from "@/components/ParticleGlobe";
 // Optional: npm install react-parallax-tilt and wrap leader cards with <Tilt> for 3D glassmorphism
 const Tilt: React.ComponentType<{ children: React.ReactNode }> | null = null;
 
-// —— Hero: Video-through-JANAF text mask, scale on scroll ——
+// —— Hero: Video-through-J&A NEXUS text mask, scale on scroll ——
 function AboutHero() {
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -47,7 +47,7 @@ function AboutHero() {
       />
       <div className="absolute inset-0 bg-navy/40" />
 
-      {/* Video visible only through JANAF text; scales up on scroll to reveal full bg */}
+      {/* Video visible only through J&A NEXUS text; scales up on scroll to reveal full bg */}
       <motion.div
         className="absolute inset-0 flex items-center justify-center pointer-events-none"
         style={{ scale: textScale, opacity: textOpacity }}
@@ -59,7 +59,7 @@ function AboutHero() {
           }}
         >
           <span className="text-[clamp(6rem,25vw,18rem)] font-black tracking-tighter leading-none select-none">
-            JANAF
+            J&A NEXUS
           </span>
         </div>
       </motion.div>
@@ -92,7 +92,7 @@ function AboutHero() {
 
 // —— Genesis: Dark section, flashlight cursor glow + line-by-line scroll ——
 const genesisLines = [
-  "JANAF Unified Group was not built in a boardroom.",
+  "J&A Nexus Limited was not built in a boardroom.",
   "It was built on the road, at the port, and in the trenches of the logistics industry.",
   "We recognized a critical gap in the market: the need for a single, unified entity that could handle customs clearance, heavy-duty transit, and volatile energy haulage without outsourcing the responsibility.",
   "Today, we are that entity.",
@@ -183,11 +183,11 @@ const leadership = [
     initials: "JON",
     image: "/jeff.jpg",
     cardQuote:
-      "Under his stewardship, JANAF Unified Group has forged key partnerships, expanding our heavy haulage footprint across Ghana.",
+      "Under his stewardship, J&A Nexus Limited has forged key partnerships, expanding our heavy haulage footprint across Ghana.",
     fullBio:
-      "Jeffery Owusu Nyarko provides visionary leadership and strategic direction across JANAF's logistics, heavy-duty transportation, and energy haulage operations. Under his stewardship, the group has forged key partnerships with leading industrial and energy sector players, rapidly expanding its footprint across Ghana. Driven by his multidisciplinary background in IT architecture and healthcare, Jeffery integrates diverse perspectives into the logistics sector, spearheading innovative tech-driven operational efficiency and advanced health-safety protocols. He holds a Bachelor's degree in Psychology from the University of Ghana, alongside prestigious technical certifications including AWS Certified Solutions Architect and CCNA, reflecting his commitment to technical excellence and sustainable growth.",
+      "Jeffery Owusu Nyarko provides visionary leadership and strategic direction across J&A Nexus's logistics, heavy-duty transportation, and energy haulage operations. Under his stewardship, the group has forged key partnerships with leading industrial and energy sector players, rapidly expanding its footprint across Ghana. Driven by his multidisciplinary background in IT architecture and healthcare, Jeffery integrates diverse perspectives into the logistics sector, spearheading innovative tech-driven operational efficiency and advanced health-safety protocols. He holds a Bachelor's degree in Psychology from the University of Ghana, alongside prestigious technical certifications including AWS Certified Solutions Architect and CCNA, reflecting his commitment to technical excellence and sustainable growth.",
     linkedin: "#",
-    email: "ceo@janafgroup.com",
+    email: "ceo@jandnexus.com",
   },
   {
     name: "Afua Konadu",
@@ -197,9 +197,9 @@ const leadership = [
     cardQuote:
       "Afua brings a unique, holistic perspective to financial leadership—one that prioritizes innovation, occupational health, and integrity.",
     fullBio:
-      "Afua Konadu leads JANAF Unified Group's financial strategy, operations, and sustainable growth initiatives. With a powerful foundation bridging finance and healthcare, Afua ensures that our financial wellness goes hand-in-hand with the physical safety of our fleet operators. A board-certified Family Nurse Practitioner (FNP-C) and a licensed financial advisor, she champions an integrated approach to corporate leadership. Her expertise ensures that JANAF maintains robust financial stability while deeply investing in the health, safety, and training of our workforce in a high-risk industry. She is a recipient of the Massachusetts Nurses Association Award for excellence in leadership.",
+      "Afua Konadu leads J&A Nexus Limited's financial strategy, operations, and sustainable growth initiatives. With a powerful foundation bridging finance and healthcare, Afua ensures that our financial wellness goes hand-in-hand with the physical safety of our fleet operators. A board-certified Family Nurse Practitioner (FNP-C) and a licensed financial advisor, she champions an integrated approach to corporate leadership. Her expertise ensures that J&A Nexus maintains robust financial stability while deeply investing in the health, safety, and training of our workforce in a high-risk industry. She is a recipient of the Massachusetts Nurses Association Award for excellence in leadership.",
     linkedin: "#",
-    email: "cfo@janafgroup.com",
+    email: "cfo@jandnexus.com",
   },
   {
     name: "Jennifer Nyarko",
@@ -207,11 +207,11 @@ const leadership = [
     initials: "JN",
     image: "/jenn.jpg",
     cardQuote:
-      "Jennifer is the organizational backbone, ensuring JANAF operates efficiently and maintains an uncompromising culture of professionalism.",
+      "Jennifer is the organizational backbone, ensuring J&A Nexus operates efficiently and maintains an uncompromising culture of professionalism.",
     fullBio:
-      "Jennifer Nyarko serves as the General Manager and Head of Human Resources, acting as the operational anchor of JANAF Unified Group. She oversees all critical administrative functions, driving rigorous policy development, elite talent acquisition, and fleet team building. Her hands-on expertise ensures that JANAF operates with maximum efficiency behind the scenes, fostering a culture of continuous improvement, safety compliance, and professional growth. Jennifer is deeply dedicated to supporting both our on-the-ground dispatch staff and our corporate clients, ensuring a seamless, high-performance experience at every touchpoint.",
+      "Jennifer Nyarko serves as the General Manager and Head of Human Resources, acting as the operational anchor of J&A Nexus Limited. She oversees all critical administrative functions, driving rigorous policy development, elite talent acquisition, and fleet team building. Her hands-on expertise ensures that J&A Nexus operates with maximum efficiency behind the scenes, fostering a culture of continuous improvement, safety compliance, and professional growth. Jennifer is deeply dedicated to supporting both our on-the-ground dispatch staff and our corporate clients, ensuring a seamless, high-performance experience at every touchpoint.",
     linkedin: "#",
-    email: "hr@janafgroup.com",
+    email: "hr@jandnexus.com",
   },
 ];
 
@@ -367,7 +367,7 @@ function LeaderCard({
             className={`object-cover transition-all duration-500 ${
               hovered ? "grayscale-0 scale-105" : "grayscale"
             }`}
-            sizes="(min-width: 1024px) 360px, (min-width: 768px) 300px, 100vw"
+            sizes="(min-width: 1024px) 320px, (min-width: 768px) 280px, 100vw"
             onError={() => setImgError(true)}
             unoptimized
           />
@@ -437,7 +437,7 @@ const milestones = [
   { phase: "Phase 1", year: "The Foundation", body: "Established headquarters at Golf Junction, Tema Community 25, securing our strategic foothold near the port." },
   { phase: "Phase 2", year: "Fleet Expansion", body: "Deployed our first dedicated fleet of heavy-duty flatbeds, transitioning from pure logistics to physical asset ownership." },
   { phase: "Phase 3", year: "Energy Division", body: "Acquired specialized tankers and achieved NPA certification to safely transport volatile fuels and chemicals." },
-  { phase: "Phase 4", year: "The Unified Group", body: "Consolidated all divisions under the JANAF Unified Group banner, offering end-to-end supply chain mastery." },
+  { phase: "Phase 4", year: "The Unified Group", body: "Consolidated all divisions under the J&A Nexus Limited banner, offering end-to-end supply chain mastery." },
 ];
 
 function TimelineSection() {
